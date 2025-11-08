@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Infix to Postfix & Prefix Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <section class="container" aria-label="Infix Converter Tool">
+      <h1>Infix to Postfix &amp; Prefix Converter</h1>
+      <form onsubmit="convert(); return false;" autocomplete="off">
+        <label for="expression">Enter Infix Expression:</label>
+        <input 
+          type="text" 
+          id="expression"
+          name="expression"
+          placeholder="E.g. (A+B)*C"
+          aria-label="Enter infix expression"
+        />
+        <button type="submit">Convert</button>
+      </form>
+      <div id="output" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
